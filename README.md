@@ -21,7 +21,7 @@
 
 ## 下载
 
-到 [Releases](../../releases) 页面下载 `QpdfGui-1.0-win64.zip`，解压后双击 `QpdfGui.exe`。
+到 [Releases](https://github.com/freewowo/qpdf-gui/releases) 页面下载 `QpdfGui-1.0-win64.zip`，解压后双击 `QpdfGui.exe`。
 
 解压后目录结构：
 
@@ -98,7 +98,7 @@ qpdf 12.4.3 的 Windows 构建基于 MinGW-w64，PE 子系统版本 5.2，只依
 
 本项目的源代码采用 [MIT License](LICENSE)。
 
-内置的 qpdf 由 Jay Berkenbilt 及贡献者开发，采用 [Apache License 2.0](LICENSE-qpdf-Apache-2.0.txt) 授权，许可证全文随程序一同分发。
+内置的 qpdf 由 Jay Berkenbilt 及贡献者开发，采用 [Apache License 2.0](QpdfGui/LICENSE-qpdf-Apache-2.0.txt) 授权，许可证全文随程序一同分发。
 
 qpdf 附带的 MinGW 运行库（`libgcc_s_seh-1.dll`、`libstdc++-6.dll`、`libwinpthread-1.dll`）分别适用 GCC 运行时例外条款与 MIT 类许可，允许随程序分发。
 
