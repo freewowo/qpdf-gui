@@ -1,0 +1,17 @@
+# 构建产物
+bin/
+obj/
+dist/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# WorkBuddy 工作区数据（含会话记忆，不应公开）
+.workbuddy-ai/
+
+# 系统文件
+Thumbs.db
+desktop.ini

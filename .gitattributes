@@ -1,0 +1,10 @@
+# 统一源码换行符，避免 Windows/Linux 协作时产生无意义的 diff
+* text=auto eol=lf
+
+# 二进制文件禁止行尾转换，否则会被损坏
+*.pdf binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.zip binary
+*.png binary
